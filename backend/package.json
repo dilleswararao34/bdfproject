@@ -1,0 +1,22 @@
+{
+  "name": "college-complaint-management-system",
+  "version": "1.0.0",
+  "description": "College Complaint Management System with custom Node.js, Express, MongoDB, JWT and bcrypt backend",
+  "main": "src/student1_server_db/server.js",
+  "scripts": {
+    "start": "node src/student1_server_db/server.js",
+    "dev": "nodemon src/student1_server_db/server.js",
+    "seed:admin": "node scripts/seedAdmin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^9.13.6"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
